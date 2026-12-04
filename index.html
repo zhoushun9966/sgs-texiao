@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三国杀OL · 牌局特效演示</title>
+  <link rel="preload" href="assets/ui-font.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/figma/5147c.png" as="image">
+  <link rel="stylesheet" href="prototype.css">
+  <script defer src="motions.js"></script>
+  <script defer src="prototype.js"></script>
+</head>
+<body>
+  <main id="stage" aria-label="牌局特效演示"></main>
+  <p id="announcement" class="screen-reader" aria-live="polite"></p>
+  <template id="frame-basic">
+<div style="position:relative;width:100%;height:100%" data-node-id="16:1810" data-name="1-1：基本牌">
+      <div style="position:absolute;height:750px;left:0;top:0;width:1650px" data-node-id="16:1812" data-name="图层 544">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/5147c.png" />
+      </div>
+      <div style="position:absolute;display:contents;left:0;top:0" data-node-id="16:1813" data-name="左-标题＆页签">
+        <div style="position:absolute;height:419px;left:27px;top:98px;width:233px" data-node-id="16:1814" data-name="左侧标签（二级）">
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -89px;mask-size:233px 419px;top:89px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1816" data-name="未选中  - 智能对象组 拷贝">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -261px;mask-size:233px 419px;top:261px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1817" data-name="未选中  - 智能对象组 拷贝 3">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -172px;mask-size:233px 419px;top:172px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1818" data-name="未选中  - 智能对象组 拷贝 2">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -350px;mask-size:233px 419px;top:350px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1819" data-name="未选中  - 智能对象组 拷贝 6">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="word-break:break-word;position:absolute;display:contents;line-height:30px;left:68.06px;font-style:normal;color:#dfca96;top:109.1px;white-space:nowrap" data-node-id="16:1820" data-name="文字">
+            <p style="translate:-50% 0;position:absolute;left:114.55px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-82.047px -109.1px;mask-size:233px 419px;font-size:26px;text-align:center;top:109.1px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1821">
+              表 情
+            </p>
+            <p style="translate:-50% 0;position:absolute;left:120.06px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-68.06px -192.1px;mask-size:233px 419px;font-size:26px;text-align:center;top:192.1px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1823">
+              自动表情
+            </p>
+            <p style="translate:-50% 0;position:absolute;left:115.07px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-80.071px -280.632px;mask-size:233px 419px;font-size:28px;text-align:center;top:280.63px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1824">
+              背 景
+            </p>
+            <p style="position:absolute;left:76.35px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-76.35px -368.97px;mask-size:233px 419px;font-size:26px;top:368.97px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1825">
+              拍一拍
+            </p>
+          </div>
+          <div style="position:absolute;height:74px;left:0;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-size:233px 419px;top:0;width:233px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1826" data-name="选中  亮黄 拷贝">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/f54e0.png" />
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:28px;left:115.49px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-77.992px -19.716px;mask-size:233px 419px;font-style:normal;color:#3e351a;font-size:30px;text-align:center;top:19.72px;white-space:nowrap;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1827">
+            特 效
+          </p>
+        </div>
+        <div style="position:absolute;height:65px;left:0;top:0;width:1650px" data-node-id="16:1828" data-name="标题">
+          <div style="position:absolute;height:65px;left:0;top:0;width:1650px" data-node-id="16:1829" data-name="图层 546">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/d9a4a.png" />
+          </div>
+          <p style="word-break:break-word;position:absolute;background-clip:text;line-height:20.523px;left:116.1px;font-style:normal;font-size:32px;color:transparent;text-shadow:0px 2px 1px rgba(0,0,0,0.4);top:22.38px;white-space:nowrap;background-image:linear-gradient(0deg, rgb(255, 234, 162) 49.42%, rgb(221, 188, 88) 99.585%), linear-gradient(90deg, rgb(211, 187, 113) 0%, rgb(211, 187, 113) 100%)" data-node-id="16:1830">
+            个性化
+          </p>
+          <div style="position:absolute;height:39px;left:28px;top:18px;width:65px" data-node-id="16:1831" data-name="返回  拷贝 5">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/3a18b.png" />
+          </div>
+        </div>
+      </div>
+      <div style="position:absolute;height:78px;left:155px;top:644px;width:72px" data-node-id="16:1832" data-name="收藏册">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/9252e.png" />
+      </div>
+      <div style="position:absolute;height:78px;left:60px;top:644px;width:72px" data-node-id="16:1833" data-name="秀坊">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/1ff1d.png" />
+      </div>
+      <div style="position:absolute;display:contents;left:1240px;top:-9.93px" data-node-id="16:1834" data-name="货币">
+        <div style="position:absolute;height:90px;left:1240px;top:-9.93px;width:176px" data-node-id="16:1835" data-name="组 4893"></div>
+      </div>
+      <div style="position:absolute;height:50px;left:645px;top:108px;width:158px" data-node-id="16:1836" data-name="未选中">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/30c57.png" />
+      </div>
+      <div style="position:absolute;height:50px;left:479px;top:108px;width:158px" data-node-id="16:1837" data-name="未选中">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/30c57.png" />
+      </div>
+      <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:557.38px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:119.33px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1838">
+        锦囊牌
+      </p>
+      <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:723.6px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:120.38px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1839">
+        其 他
+      </p>
+      <div style="position:absolute;height:54px;left:305px;top:103px;width:158px" data-node-id="16:1840" data-name="选中  2 拷贝">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/5d80e.png" />
+      </div>
+      <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:383.17px;font-style:normal;color:#3e351a;font-size:28px;text-align:center;top:118.28px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1841">
+        基本牌
+      </p>
+      <div style="position:absolute;height:562px;left:305px;top:170px;width:1216px" data-node-id="16:1842" data-name="内容底 拷贝 2">
+        <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+          <img alt="" style="position:absolute;height:100%;left:-25.68%;max-width:none;top:0;width:127.41%" src="assets/figma/a3545.png" />
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:385px;top:417px" data-node-id="16:1843">
+        <div style="position:absolute;height:32px;left:385px;opacity:.65;top:443px;width:149px" data-node-id="16:1844" data-name="时间底">
+          <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/2230d.png" />
+        </div>
+        <p style="word-break:break-word;position:absolute;line-height:81.688px;left:436px;font-style:normal;color:#f2e4c0;font-size:20px;top:417px;white-space:nowrap" data-node-id="16:1845">天 </p>
+        <p style="word-break:break-word;position:absolute;line-height:81.688px;left:468px;font-style:normal;color:#f2e4c0;font-size:20px;top:417px;white-space:nowrap" data-node-id="16:1846">
+          时
+        </p>
+        <p style="word-break:break-word;position:absolute;height:48px;line-height:81.688px;left:427px;font-style:normal;color:#f2e4c0;font-size:20px;top:419px;width:10px" data-node-id="16:1847">
+          1
+        </p>
+        <p style="word-break:break-word;position:absolute;height:48px;line-height:81.688px;left:446px;font-style:normal;color:#f2e4c0;font-size:20px;top:419px;width:20px" data-node-id="16:1848"> 6</p>
+      </div>
+      <div style="position:absolute;height:41px;left:370px;top:200px;width:256px;background-image:linear-gradient(to right,rgba(25,25,25,0.45),rgba(0,0,0,0))" data-node-id="16:1849"></div>
+      <p style="word-break:break-word;position:absolute;height:57px;line-height:81.688px;left:391px;font-style:normal;color:#f2e4c0;font-size:26px;top:180px;letter-spacing:1.3px;width:131px" data-node-id="16:1850">
+        杀 2/4
+      </p>
+      <div style="position:absolute;height:41px;left:364px;top:499px;width:256px;background-image:linear-gradient(to right,rgba(25,25,25,0.45),rgba(0,0,0,0))" data-node-id="16:1851"></div>
+      <p style="word-break:break-word;position:absolute;height:57px;line-height:81.688px;left:385px;font-style:normal;color:#f2e4c0;font-size:26px;top:479px;letter-spacing:1.3px;width:131px" data-node-id="16:1852">
+        闪 2/3
+      </p>
+      <div style="position:absolute;display:contents;left:359px;top:248px" data-node-id="16:1853">
+        <div style="position:absolute;display:contents;left:359px;top:248px" data-node-id="16:1854">
+          <div style="position:absolute;left:364px;width:183px;height:183px;top:255.41px" data-node-id="16:1855" data-name="组 5190 拷贝">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+            </div>
+          </div>
+          <div style="position:absolute;height:187px;left:370px;top:248px;width:168px" data-node-id="16:1856" data-name="UI">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+            </div>
+          </div>
+          <div style="position:absolute;background:#402f15;height:178px;left:373px;top:257px;width:165px" data-node-id="16:1857"></div>
+          <div style="position:absolute;height:139px;left:369px;top:299px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939)" data-node-id="16:1858"></div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:462px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:402.41px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1859">
+            十八周年
+          </p>
+          <div style="position:absolute;display:contents;left:359px;top:257.41px" data-node-id="16:1860">
+            <div style="position:absolute;display:flex;height:187.004px;align-items:center;justify-content:center;left:359px;top:257.41px;width:193.006px" data-node-id="16:1861">
+              <div style="scale:1 -1;flex:none;rotate:-41.94deg">
+                <div style="height:94.731px;position:relative;width:174.359px" data-name="image 254">
+                  <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                    <img alt="" style="position:absolute;height:1070.59%;left:-14.73%;max-width:none;top:-310.69%;width:96.94%" src="assets/figma/e25d3.png" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:369px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:1862"></div>
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:575px;top:248px" data-node-id="16:1863">
+        <div style="position:absolute;display:contents;left:575px;top:248px" data-node-id="16:1864">
+          <div style="position:absolute;left:575px;width:183px;height:183px;top:255.41px" data-node-id="16:1865" data-name="组 5190 拷贝">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+            </div>
+          </div>
+          <div style="position:absolute;height:187px;left:581px;top:248px;width:168px" data-node-id="16:1866" data-name="UI">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+            </div>
+          </div>
+          <div style="position:absolute;background:#402f15;height:178px;left:583px;top:257px;width:166px" data-node-id="16:1867"></div>
+          <div style="position:absolute;height:155px;left:580px;top:283.41px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939)" data-node-id="16:1868"></div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:669px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:402px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1870">
+            默认
+          </p>
+          <div style="position:absolute;border-width:4px;border-color:#795c2e;border-style:solid;height:183px;left:580px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:1871"></div>
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:782px;top:248px" data-node-id="16:1872">
+        <div style="position:absolute;display:contents;left:782px;top:248px" data-node-id="16:1873">
+          <div style="position:absolute;display:contents;left:782px;top:248px" data-node-id="16:1874">
+            <div style="position:absolute;left:782px;width:183px;height:183px;top:255.41px" data-node-id="16:1875" data-name="组 5190 拷贝">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-position:bottom;pointer-events:none;width:100%;height:100%" src="assets/figma/a1d42.png" />
+            </div>
+            <div style="position:absolute;height:187px;left:787px;top:248px;width:170px" data-node-id="16:1876" data-name="UI">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+              </div>
+            </div>
+            <div style="position:absolute;background:#402f15;height:178px;left:790px;top:257px;width:165px" data-node-id="16:1877"></div>
+            <div style="position:absolute;left:804px;width:156px;height:156px;top:262.41px" data-node-id="16:1878" data-name="image 253">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/b580d.png" />
+            </div>
+            <div style="position:absolute;background-color:black;height:181px;left:791px;opacity:.45;top:257px;width:165px" data-node-id="16:1879"></div>
+            <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:787px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:1880"></div>
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:878.5px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:398.41px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1881">
+            周年庆
+          </p>
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:982.43px;top:215.72px" data-node-id="16:2171">
+        <div style="position:absolute;display:contents;left:982.43px;top:215.72px" data-node-id="16:2172">
+          <div style="position:absolute;display:contents;left:982.43px;top:215.72px" data-node-id="16:2173">
+            <div style="position:absolute;left:988px;width:183px;height:183px;top:255.41px" data-node-id="16:2174" data-name="组 5190 拷贝">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-position:bottom;pointer-events:none;width:100%;height:100%" src="assets/figma/a1d42.png" />
+            </div>
+            <div style="position:absolute;height:187px;left:993px;top:248px;width:170px" data-node-id="16:2175" data-name="UI">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+              </div>
+            </div>
+            <div style="position:absolute;background:#402f15;height:178px;left:996px;top:257px;width:165px" data-node-id="16:2176"></div>
+            <div style="position:absolute;display:flex;height:218.731px;align-items:center;justify-content:center;left:982.43px;top:215.72px;width:192.74px" data-node-id="17:2220">
+              <div style="flex:none;rotate:36.74deg">
+                <div style="height:211px;position:relative;width:83px" data-name="image 270">
+                  <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                    <img alt="" style="position:absolute;height:210.7%;left:-157.59%;max-width:none;top:0;width:536.13%" src="assets/figma/6eb72.png" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="position:absolute;background-color:black;height:181px;left:997px;opacity:.45;top:257px;width:165px" data-node-id="16:2178"></div>
+            <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:993px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:2179"></div>
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:1084px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:398.41px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2180">
+            花好月圆
+          </p>
+        </div>
+      </div>
+      <div style="position:absolute;display:flex;height:157.843px;align-items:center;justify-content:center;left:590px;top:583px;width:158.849px" data-node-id="16:1882">
+        <div style="flex:none;rotate:45.53deg">
+          <div style="height:150.132px;position:relative;width:73.812px" data-name="image 263">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:206.92%;left:-33.07%;max-width:none;top:-96.13%;width:841.73%" src="assets/figma/2edec.png" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="position:absolute;height:25px;left:920px;top:262px;width:37px" data-node-id="16:1883" data-name="形状 7 拷贝">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/ad0c0.png" />
+      </div>
+      <div style="position:absolute;height:25px;left:1126px;top:262px;width:37px" data-node-id="16:2181" data-name="形状 7 拷贝">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/ad0c0.png" />
+      </div>
+      <div style="position:absolute;height:47px;left:340px;top:232px;width:143px" data-node-id="16:1884" data-name="image 262">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/65add.png" />
+      </div>
+      <div style="position:absolute;display:contents;left:368px;top:540px" data-node-id="16:1885" data-name="Mask group">
+        <div style="position:absolute;display:contents;left:781.57px;top:552.28px" data-node-id="17:2232">
+          <div style="position:absolute;display:contents;left:781.57px;top:552.28px" data-node-id="17:2233">
+            <div style="position:absolute;display:contents;left:781.57px;top:552.28px" data-node-id="17:2234">
+              <div style="position:absolute;left:781.57px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-413.567px -19.691px;mask-size:862px 192px;width:183px;height:183px;top:559.69px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="17:2235" data-name="组 5190 拷贝">
+                <img alt="" style="position:absolute;inset:0;max-width:none;object-position:bottom;pointer-events:none;width:100%;height:100%" src="assets/figma/a1d42.png" />
+              </div>
+              <div style="position:absolute;height:187px;left:786.57px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-418.567px -12.279px;mask-size:862px 192px;top:552.28px;width:170px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="17:2236" data-name="UI">
+                <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                  <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+                </div>
+              </div>
+              <div style="position:absolute;height:178px;left:791px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-423px -21px;mask-size:862px 192px;top:561px;width:167px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="17:2237">
+                <div aria-hidden style="position:absolute;inset:0;pointer-events:none">
+                  <div style="position:absolute;background:#402f15;inset:0"></div>
+                  <img alt="" style="position:absolute;max-width:none;object-fit:cover;width:100%;height:100%" src="assets/figma/cbdba.png" />
+                </div>
+              </div>
+              <div style="position:absolute;background-color:black;height:180px;left:791px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-423px -22px;mask-size:862px 192px;opacity:.45;top:562px;width:165px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="17:2239"></div>
+              <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:786.57px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-418.567px -19.691px;mask-size:862px 192px;border-radius:2px;top:559.69px;width:173px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="17:2240"></div>
+            </div>
+            <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:877.57px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-451.567px -162.691px;mask-size:862px 192px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:702.69px;letter-spacing:1.2px;white-space:nowrap;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="17:2241">
+              画好月圆
+            </p>
+          </div>
+        </div>
+        <div style="position:absolute;display:contents;left:364px;top:551px" data-node-id="16:1887">
+          <div style="position:absolute;display:contents;left:364px;top:551px" data-node-id="16:1888">
+            <div style="position:absolute;left:364px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:4px -18.411px;mask-size:862px 192px;width:183px;height:183px;top:558.41px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1889" data-name="组 5190 拷贝">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+              </div>
+            </div>
+            <div style="position:absolute;height:187px;left:370px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-2px -11px;mask-size:862px 192px;top:551px;width:168px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1890" data-name="UI">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+              </div>
+            </div>
+            <div style="position:absolute;background:#402f15;height:178px;left:372px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-4px -20px;mask-size:862px 192px;top:560px;width:167px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1891"></div>
+            <div style="position:absolute;height:139px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-1px -62px;mask-size:862px 192px;top:602px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939);mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1892"></div>
+            <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:462px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-36px -165.411px;mask-size:862px 192px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:705.41px;letter-spacing:1.2px;white-space:nowrap;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1893">
+              十八周年
+            </p>
+            <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-1px -18.411px;mask-size:862px 192px;border-radius:2px;top:558.41px;width:173px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1894"></div>
+          </div>
+        </div>
+        <div style="position:absolute;display:contents;left:319px;top:540px" data-node-id="16:1895">
+          <div style="position:absolute;display:contents;left:319px;top:540px" data-node-id="16:1896">
+            <div style="position:absolute;left:575px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-207px -18.411px;mask-size:862px 192px;width:183px;height:183px;top:558.41px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1897" data-name="组 5190 拷贝">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+              </div>
+            </div>
+            <div style="position:absolute;height:187px;left:581px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-213px -11px;mask-size:862px 192px;top:551px;width:168px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1898" data-name="UI">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+              </div>
+            </div>
+            <div style="position:absolute;background:#402f15;height:178px;left:584px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-216px -20px;mask-size:862px 192px;top:560px;width:165px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1899"></div>
+            <div style="position:absolute;height:155px;left:580px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-212px -46.411px;mask-size:862px 192px;top:586.41px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939);mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1900"></div>
+            <div style="position:absolute;height:166px;left:530px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-162px -24px;mask-size:862px 192px;top:564px;width:295px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1901" data-name="02-闪 2">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/f0f51.png" />
+            </div>
+            <div style="position:absolute;height:166px;left:319px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:49px -26px;mask-size:862px 192px;top:566px;width:295px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1902" data-name="02-闪 3">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/4d528.png" />
+            </div>
+            <div style="position:absolute;height:166px;left:739px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-371px -26px;mask-size:862px 192px;top:566px;width:295px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1903" data-name="02-闪 1"></div>
+            <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:669px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-272px -165px;mask-size:862px 192px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:705px;letter-spacing:1.2px;white-space:nowrap;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1904">
+              默认
+            </p>
+            <div style="position:absolute;border-width:4px;border-color:#795c2e;border-style:solid;height:183px;left:580px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-212px -18.411px;mask-size:862px 192px;border-radius:2px;top:558.41px;width:173px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1905"></div>
+            <div style="position:absolute;height:47px;left:555px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-187px 0px;mask-size:862px 192px;top:540px;width:143px;mask-image:url('assets/figma/3f7f9.svg')" data-node-id="16:1906" data-name="image 264">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/65add.png" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="position:absolute;height:145px;left:538px;top:262px;width:257px" data-node-id="16:2157" data-name="image 269">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/8ca7e.png" />
+      </div>
+    </div>
+</template>
+<template id="frame-tricks">
+<div style="position:relative;width:100%;height:100%" data-node-id="16:1949" data-name="2-1：锦囊牌">
+      <div style="position:absolute;height:750px;left:0;top:0;width:1650px" data-node-id="16:1951" data-name="图层 544">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/5147c.png" />
+      </div>
+      <div style="position:absolute;display:contents;left:0;top:0" data-node-id="16:1952" data-name="左-标题＆页签">
+        <div style="position:absolute;height:419px;left:27px;top:98px;width:233px" data-node-id="16:1953" data-name="左侧标签（二级）">
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -89px;mask-size:233px 419px;top:89px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1955" data-name="未选中  - 智能对象组 拷贝">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -261px;mask-size:233px 419px;top:261px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1956" data-name="未选中  - 智能对象组 拷贝 3">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -172px;mask-size:233px 419px;top:172px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1957" data-name="未选中  - 智能对象组 拷贝 2">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -350px;mask-size:233px 419px;top:350px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1958" data-name="未选中  - 智能对象组 拷贝 6">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="word-break:break-word;position:absolute;display:contents;line-height:30px;left:68.06px;font-style:normal;color:#dfca96;top:109.1px;white-space:nowrap" data-node-id="16:1959" data-name="文字">
+            <p style="translate:-50% 0;position:absolute;left:114.55px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-82.047px -109.1px;mask-size:233px 419px;font-size:26px;text-align:center;top:109.1px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1960">
+              表 情
+            </p>
+            <p style="translate:-50% 0;position:absolute;left:120.06px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-68.06px -192.1px;mask-size:233px 419px;font-size:26px;text-align:center;top:192.1px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1962">
+              自动表情
+            </p>
+            <p style="translate:-50% 0;position:absolute;left:115.07px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-80.071px -280.632px;mask-size:233px 419px;font-size:28px;text-align:center;top:280.63px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1963">
+              背 景
+            </p>
+            <p style="position:absolute;left:76.35px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-76.35px -368.97px;mask-size:233px 419px;font-size:26px;top:368.97px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1964">
+              拍一拍
+            </p>
+          </div>
+          <div style="position:absolute;height:74px;left:0;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-size:233px 419px;top:0;width:233px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1965" data-name="选中  亮黄 拷贝">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/f54e0.png" />
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:28px;left:115.49px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-77.992px -19.716px;mask-size:233px 419px;font-style:normal;color:#3e351a;font-size:30px;text-align:center;top:19.72px;white-space:nowrap;mask-image:url('assets/figma/6b385.png')" data-node-id="16:1966">
+            特 效
+          </p>
+        </div>
+        <div style="position:absolute;height:65px;left:0;top:0;width:1650px" data-node-id="16:1967" data-name="标题">
+          <div style="position:absolute;height:65px;left:0;top:0;width:1650px" data-node-id="16:1968" data-name="图层 546">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/d9a4a.png" />
+          </div>
+          <p style="word-break:break-word;position:absolute;background-clip:text;line-height:20.523px;left:116.1px;font-style:normal;font-size:32px;color:transparent;text-shadow:0px 2px 1px rgba(0,0,0,0.4);top:22.38px;white-space:nowrap;background-image:linear-gradient(0deg, rgb(255, 234, 162) 49.42%, rgb(221, 188, 88) 99.585%), linear-gradient(90deg, rgb(211, 187, 113) 0%, rgb(211, 187, 113) 100%)" data-node-id="16:1969">
+            个性化
+          </p>
+          <div style="position:absolute;height:39px;left:28px;top:18px;width:65px" data-node-id="16:1970" data-name="返回  拷贝 5">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/3a18b.png" />
+          </div>
+        </div>
+      </div>
+      <div style="position:absolute;height:78px;left:155px;top:644px;width:72px" data-node-id="16:1971" data-name="收藏册">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/9252e.png" />
+      </div>
+      <div style="position:absolute;height:78px;left:60px;top:644px;width:72px" data-node-id="16:1972" data-name="秀坊">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/1ff1d.png" />
+      </div>
+      <div style="position:absolute;display:contents;left:1240px;top:-9.93px" data-node-id="16:1973" data-name="货币">
+        <div style="position:absolute;height:90px;left:1240px;top:-9.93px;width:176px" data-node-id="16:1974" data-name="组 4893"></div>
+      </div>
+      <div style="position:absolute;height:50px;left:645px;top:108px;width:158px" data-node-id="16:1975" data-name="未选中">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/30c57.png" />
+      </div>
+      <div style="position:absolute;height:50px;left:306px;top:108px;width:158px" data-node-id="16:1976" data-name="未选中">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/30c57.png" />
+      </div>
+      <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:384.38px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:119.33px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1977">
+        基本牌
+      </p>
+      <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:723.6px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:120.38px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1978">
+        其 他
+      </p>
+      <div style="position:absolute;height:54px;left:475px;top:103px;width:158px" data-node-id="16:1979" data-name="选中  2 拷贝">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/5d80e.png" />
+      </div>
+      <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:553.17px;font-style:normal;color:#3e351a;font-size:28px;text-align:center;top:118.28px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1980">
+        锦囊牌
+      </p>
+      <div style="position:absolute;height:552px;left:305px;top:170px;width:1216px" data-node-id="16:1981" data-name="内容底 拷贝 2">
+        <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+          <img alt="" style="position:absolute;height:100%;left:-25.68%;max-width:none;top:0;width:127.41%" src="assets/figma/a3545.png" />
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:353px;top:535px" data-node-id="16:1982" data-name="Mask group">
+        <div style="position:absolute;display:contents;left:369px;top:553.41px" data-node-id="16:1984">
+          <div style="position:absolute;display:contents;left:369px;top:553.41px" data-node-id="16:1985">
+            <div style="position:absolute;height:181px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-16px -20px;mask-size:702px 187px;top:555px;width:171px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1986" data-name="image 258">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+              </div>
+            </div>
+            <div style="position:absolute;height:157px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-16px -40px;mask-size:702px 187px;top:575px;width:171px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1987" data-name="image 260">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:129.3%;left:0;max-width:none;top:0;width:118.71%" src="assets/figma/f193e.png" />
+              </div>
+            </div>
+            <div style="position:absolute;height:81px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-16px -120px;mask-size:702px 187px;top:655px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939);mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1988"></div>
+            <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:462px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-51px -165.411px;mask-size:702px 187px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:700.41px;letter-spacing:1.2px;white-space:nowrap;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1989">
+              十八周年
+            </p>
+            <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-16px -18.411px;mask-size:702px 187px;border-radius:2px;top:553.41px;width:173px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1990"></div>
+          </div>
+        </div>
+        <div style="position:absolute;display:contents;left:779px;top:553px" data-node-id="16:1991">
+          <div style="position:absolute;display:contents;left:779px;top:553px" data-node-id="16:1992">
+            <div style="position:absolute;height:181px;left:779px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-426px -19.589px;mask-size:702px 187px;top:554.59px;width:171px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1993" data-name="image 258">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+              </div>
+            </div>
+            <div style="position:absolute;left:788px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-435px -27px;mask-size:702px 187px;width:154px;height:154px;top:562px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1994" data-name="image 261">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/c3149.png" />
+            </div>
+            <div style="position:absolute;background-color:black;height:177px;left:782px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-429px -20px;mask-size:702px 187px;opacity:.45;top:555px;width:165px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1995"></div>
+            <div style="position:absolute;height:25px;left:911px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-558px -25.589px;mask-size:702px 187px;top:560.59px;width:37px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1996" data-name="形状 7 拷贝">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/ad0c0.png" />
+            </div>
+            <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:875.5px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-479px -161px;mask-size:702px 187px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:696px;letter-spacing:1.2px;white-space:nowrap;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1997">
+              周年庆
+            </p>
+            <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:779px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-426px -18px;mask-size:702px 187px;border-radius:2px;top:553px;width:173px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:1998"></div>
+          </div>
+        </div>
+        <div style="position:absolute;display:contents;left:509px;top:553px" data-node-id="16:1999">
+          <div style="position:absolute;display:contents;left:509px;top:553px" data-node-id="16:2000">
+            <div style="position:absolute;height:183px;left:581px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-228px -18px;mask-size:702px 187px;top:553px;width:172px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2001" data-name="组 5190 拷贝">
+              <div aria-hidden style="position:absolute;inset:0;pointer-events:none">
+                <div style="position:absolute;inset:0;overflow:hidden">
+                  <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+                </div>
+                <div style="position:absolute;inset:0;overflow:hidden">
+                  <img alt="" style="position:absolute;height:182.95%;left:-178.12%;max-width:none;top:-1.48%;width:476.75%" src="assets/figma/433ca.png" />
+                </div>
+              </div>
+            </div>
+            <div style="position:absolute;height:181px;left:581px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-228px -20px;mask-size:702px 187px;top:555px;width:171px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2002" data-name="image 258">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+              </div>
+            </div>
+            <div style="position:absolute;height:174px;left:509px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-156px -23px;mask-size:702px 187px;top:558px;width:309px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2003" data-name="04-顺手牵羊 1">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/2f9bd.png" />
+            </div>
+            <div style="position:absolute;height:81px;left:580px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-227px -120px;mask-size:702px 187px;top:655px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939);mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2004"></div>
+            <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:669px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-287px -165px;mask-size:702px 187px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:700px;letter-spacing:1.2px;white-space:nowrap;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2005">
+              默认
+            </p>
+            <div style="position:absolute;border-width:4px;border-color:#795c2e;border-style:solid;height:183px;left:580px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-227px -18.411px;mask-size:702px 187px;border-radius:2px;top:553.41px;width:173px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2006"></div>
+          </div>
+        </div>
+        <div style="position:absolute;height:47px;left:555px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-202px 4px;mask-size:702px 187px;top:531px;width:143px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2007" data-name="image 265">
+          <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/65add.png" />
+        </div>
+      </div>
+      <div style="position:absolute;height:41px;left:370px;top:200px;width:256px;background-image:linear-gradient(to right,rgba(25,25,25,0.45),rgba(0,0,0,0))" data-node-id="16:2008"></div>
+      <p style="word-break:break-word;position:absolute;height:57px;line-height:81.688px;left:391px;font-style:normal;color:#f2e4c0;font-size:26px;top:180px;letter-spacing:1.3px;width:254px" data-node-id="16:2009">
+        南蛮入侵 2/3
+      </p>
+      <div style="position:absolute;height:41px;left:364px;top:494px;width:256px;background-image:linear-gradient(to right,rgba(25,25,25,0.45),rgba(0,0,0,0))" data-node-id="16:2010"></div>
+      <p style="word-break:break-word;position:absolute;height:57px;line-height:81.688px;left:385px;font-style:normal;color:#f2e4c0;font-size:26px;top:474px;letter-spacing:1.3px;width:196px" data-node-id="16:2011">
+        顺手牵羊 2/4
+      </p>
+      <div style="position:absolute;display:contents;left:369px;top:255.41px" data-node-id="16:2012">
+        <div style="position:absolute;display:contents;left:369px;top:255.41px" data-node-id="16:2013">
+          <div style="position:absolute;height:181px;left:369px;top:257px;width:171px" data-node-id="16:2014" data-name="image 258">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+            </div>
+          </div>
+          <div style="position:absolute;left:377px;width:157px;height:157px;top:261px" data-node-id="16:2015" data-name="image 259">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/c9e56.png" />
+          </div>
+          <div style="position:absolute;height:74px;left:369px;top:364px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939)" data-node-id="16:2016"></div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:462px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:402.41px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2017">
+            十八周年
+          </p>
+          <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:369px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:2018"></div>
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:779px;top:255.41px" data-node-id="16:2019">
+        <div style="position:absolute;display:contents;left:779px;top:255.41px" data-node-id="16:2020">
+          <div style="position:absolute;height:181px;left:779px;top:257px;width:171px" data-node-id="16:2021" data-name="image 258">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+            </div>
+          </div>
+          <div style="position:absolute;height:129px;left:800px;top:273px;width:126px" data-node-id="16:2022">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/354a8.png" />
+          </div>
+          <div style="position:absolute;background-color:black;height:179px;left:782px;opacity:.45;top:257px;width:165px" data-node-id="16:2023"></div>
+          <div style="position:absolute;height:25px;left:911px;top:263px;width:37px" data-node-id="16:2024" data-name="形状 7 拷贝">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/ad0c0.png" />
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:868.5px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:405px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2025">
+            周年庆
+          </p>
+          <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:779px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:2026"></div>
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:580px;top:255px" data-node-id="16:2027">
+        <div style="position:absolute;display:contents;left:580px;top:255px" data-node-id="16:2028">
+          <div style="position:absolute;height:183px;left:581px;top:255px;width:172px" data-node-id="16:2029" data-name="组 5190 拷贝">
+            <div aria-hidden style="position:absolute;inset:0;pointer-events:none">
+              <div style="position:absolute;inset:0;overflow:hidden">
+                <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+              </div>
+              <div style="position:absolute;inset:0;overflow:hidden">
+                <img alt="" style="position:absolute;height:182.95%;left:-178.12%;max-width:none;top:-1.48%;width:476.75%" src="assets/figma/433ca.png" />
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;height:181px;left:581px;top:257px;width:171px" data-node-id="16:2030" data-name="image 258">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+            </div>
+          </div>
+          <div style="position:absolute;height:74px;left:580px;top:364px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939)" data-node-id="16:2031"></div>
+          <div style="position:absolute;height:126px;left:581px;top:272px;width:164px" data-node-id="16:2032" data-name="07-南蛮入侵 1">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:100%;left:-14.02%;max-width:none;top:0;width:136.59%" src="assets/figma/f0479.png" />
+            </div>
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:669px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:402px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2033">
+            默认
+          </p>
+          <div style="position:absolute;border-width:4px;border-color:#795c2e;border-style:solid;height:183px;left:580px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:2034"></div>
+        </div>
+      </div>
+      <div style="position:absolute;height:47px;left:341px;top:238px;width:143px" data-node-id="16:2035" data-name="image 264">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/65add.png" />
+      </div>
+      <div style="position:absolute;display:contents;left:385px;top:417px" data-node-id="16:2036">
+        <div style="position:absolute;height:32px;left:385px;opacity:.65;top:443px;width:149px" data-node-id="16:2037" data-name="时间底">
+          <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/2230d.png" />
+        </div>
+        <p style="word-break:break-word;position:absolute;line-height:81.688px;left:436px;font-style:normal;color:#f2e4c0;font-size:20px;top:417px;white-space:nowrap" data-node-id="16:2038">天 </p>
+        <p style="word-break:break-word;position:absolute;line-height:81.688px;left:468px;font-style:normal;color:#f2e4c0;font-size:20px;top:417px;white-space:nowrap" data-node-id="16:2039">
+          时
+        </p>
+        <p style="word-break:break-word;position:absolute;height:48px;line-height:81.688px;left:427px;font-style:normal;color:#f2e4c0;font-size:20px;top:419px;width:10px" data-node-id="16:2040">
+          1
+        </p>
+        <p style="word-break:break-word;position:absolute;height:48px;line-height:81.688px;left:446px;font-style:normal;color:#f2e4c0;font-size:20px;top:419px;width:20px" data-node-id="16:2041"> 6</p>
+      </div>
+    </div>
+</template>
+<template id="frame-other">
+<div style="position:relative;width:100%;height:100%" data-node-id="16:2042" data-name="3-1：其他">
+      <div style="position:absolute;height:750px;left:0;top:0;width:1650px" data-node-id="16:2044" data-name="图层 544">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/5147c.png" />
+      </div>
+      <div style="position:absolute;display:contents;left:0;top:0" data-node-id="16:2045" data-name="左-标题＆页签">
+        <div style="position:absolute;height:419px;left:27px;top:98px;width:233px" data-node-id="16:2046" data-name="左侧标签（二级）">
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -89px;mask-size:233px 419px;top:89px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2048" data-name="未选中  - 智能对象组 拷贝">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -261px;mask-size:233px 419px;top:261px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2049" data-name="未选中  - 智能对象组 拷贝 3">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -172px;mask-size:233px 419px;top:172px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2050" data-name="未选中  - 智能对象组 拷贝 2">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="position:absolute;height:68px;left:3px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-3px -350px;mask-size:233px 419px;top:350px;width:227px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2051" data-name="未选中  - 智能对象组 拷贝 6">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/af389.png" />
+          </div>
+          <div style="word-break:break-word;position:absolute;display:contents;line-height:30px;left:68.06px;font-style:normal;color:#dfca96;top:109.1px;white-space:nowrap" data-node-id="16:2052" data-name="文字">
+            <p style="translate:-50% 0;position:absolute;left:114.55px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-82.047px -109.1px;mask-size:233px 419px;font-size:26px;text-align:center;top:109.1px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2053">
+              表 情
+            </p>
+            <p style="translate:-50% 0;position:absolute;left:120.06px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-68.06px -192.1px;mask-size:233px 419px;font-size:26px;text-align:center;top:192.1px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2055">
+              自动表情
+            </p>
+            <p style="translate:-50% 0;position:absolute;left:115.07px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-80.071px -280.632px;mask-size:233px 419px;font-size:28px;text-align:center;top:280.63px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2056">
+              背 景
+            </p>
+            <p style="position:absolute;left:76.35px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-76.35px -368.97px;mask-size:233px 419px;font-size:26px;top:368.97px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2057">
+              拍一拍
+            </p>
+          </div>
+          <div style="position:absolute;height:74px;left:0;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-size:233px 419px;top:0;width:233px;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2058" data-name="选中  亮黄 拷贝">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/f54e0.png" />
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:28px;left:115.49px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-77.992px -19.716px;mask-size:233px 419px;font-style:normal;color:#3e351a;font-size:30px;text-align:center;top:19.72px;white-space:nowrap;mask-image:url('assets/figma/6b385.png')" data-node-id="16:2059">
+            特 效
+          </p>
+        </div>
+        <div style="position:absolute;height:65px;left:0;top:0;width:1650px" data-node-id="16:2060" data-name="标题">
+          <div style="position:absolute;height:65px;left:0;top:0;width:1650px" data-node-id="16:2061" data-name="图层 546">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/d9a4a.png" />
+          </div>
+          <p style="word-break:break-word;position:absolute;background-clip:text;line-height:20.523px;left:116.1px;font-style:normal;font-size:32px;color:transparent;text-shadow:0px 2px 1px rgba(0,0,0,0.4);top:22.38px;white-space:nowrap;background-image:linear-gradient(0deg, rgb(255, 234, 162) 49.42%, rgb(221, 188, 88) 99.585%), linear-gradient(90deg, rgb(211, 187, 113) 0%, rgb(211, 187, 113) 100%)" data-node-id="16:2062">
+            个性化
+          </p>
+          <div style="position:absolute;height:39px;left:28px;top:18px;width:65px" data-node-id="16:2063" data-name="返回  拷贝 5">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/3a18b.png" />
+          </div>
+        </div>
+      </div>
+      <div style="position:absolute;height:78px;left:155px;top:644px;width:72px" data-node-id="16:2064" data-name="收藏册">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/9252e.png" />
+      </div>
+      <div style="position:absolute;height:78px;left:60px;top:644px;width:72px" data-node-id="16:2065" data-name="秀坊">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/1ff1d.png" />
+      </div>
+      <div style="position:absolute;display:contents;left:1240px;top:-9.93px" data-node-id="16:2066" data-name="货币">
+        <div style="position:absolute;height:90px;left:1240px;top:-9.93px;width:176px" data-node-id="16:2067" data-name="组 4893"></div>
+      </div>
+      <div style="position:absolute;height:50px;left:475px;top:108px;width:158px" data-node-id="16:2068" data-name="未选中">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/30c57.png" />
+      </div>
+      <div style="position:absolute;height:50px;left:306px;top:108px;width:158px" data-node-id="16:2069" data-name="未选中">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/30c57.png" />
+      </div>
+      <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:553.6px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:120.38px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2070">
+        锦囊牌
+      </p>
+      <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:384.38px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:119.33px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2071">
+        基本牌
+      </p>
+      <div style="position:absolute;height:54px;left:645px;top:105px;width:158px" data-node-id="16:2072" data-name="选中  2 拷贝">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/5d80e.png" />
+      </div>
+      <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:723.17px;font-style:normal;color:#3e351a;font-size:28px;text-align:center;top:120.28px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2073">
+        其 他
+      </p>
+      <div style="position:absolute;height:552px;left:305px;top:170px;width:1216px" data-node-id="16:2074" data-name="内容底 拷贝 2">
+        <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+          <img alt="" style="position:absolute;height:100%;left:-25.68%;max-width:none;top:0;width:127.41%" src="assets/figma/a3545.png" />
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:353px;top:535px" data-node-id="16:2075" data-name="Mask group">
+        <div style="position:absolute;display:contents;left:369px;top:553.41px" data-node-id="16:2077">
+          <div style="position:absolute;display:contents;left:369px;top:553.41px" data-node-id="16:2078">
+            <div style="position:absolute;height:181px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-16px -20px;mask-size:702px 187px;top:555px;width:171px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2079" data-name="image 258">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+              </div>
+            </div>
+            <div style="position:absolute;height:157px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-16px -40px;mask-size:702px 187px;top:575px;width:171px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2080" data-name="image 260">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:129.3%;left:0;max-width:none;top:0;width:118.71%" src="assets/figma/f193e.png" />
+              </div>
+            </div>
+            <div style="position:absolute;height:81px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-16px -120px;mask-size:702px 187px;top:655px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939);mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2081"></div>
+            <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:462px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-51px -165.411px;mask-size:702px 187px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:700.41px;letter-spacing:1.2px;white-space:nowrap;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2082">
+              十八周年
+            </p>
+            <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:369px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-16px -18.411px;mask-size:702px 187px;border-radius:2px;top:553.41px;width:173px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2083"></div>
+          </div>
+        </div>
+        <div style="position:absolute;display:contents;left:779px;top:553px" data-node-id="16:2084">
+          <div style="position:absolute;display:contents;left:779px;top:553px" data-node-id="16:2085">
+            <div style="position:absolute;height:181px;left:779px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-426px -19.589px;mask-size:702px 187px;top:554.59px;width:171px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2086" data-name="image 258">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+              </div>
+            </div>
+            <div style="position:absolute;left:788px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-435px -27px;mask-size:702px 187px;width:154px;height:154px;top:562px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2087" data-name="image 261">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/c3149.png" />
+            </div>
+            <div style="position:absolute;background-color:black;height:177px;left:782px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-429px -20px;mask-size:702px 187px;opacity:.45;top:555px;width:165px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2088"></div>
+            <div style="position:absolute;height:25px;left:911px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-558px -25.589px;mask-size:702px 187px;top:560.59px;width:37px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2089" data-name="形状 7 拷贝">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/ad0c0.png" />
+            </div>
+            <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:875.5px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-479px -161px;mask-size:702px 187px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:696px;letter-spacing:1.2px;white-space:nowrap;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2090">
+              周年庆
+            </p>
+            <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:779px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-426px -18px;mask-size:702px 187px;border-radius:2px;top:553px;width:173px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2091"></div>
+          </div>
+        </div>
+        <div style="position:absolute;display:contents;left:509px;top:553px" data-node-id="16:2092">
+          <div style="position:absolute;display:contents;left:509px;top:553px" data-node-id="16:2093">
+            <div style="position:absolute;height:183px;left:581px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-228px -18px;mask-size:702px 187px;top:553px;width:172px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2094" data-name="组 5190 拷贝">
+              <div aria-hidden style="position:absolute;inset:0;pointer-events:none">
+                <div style="position:absolute;inset:0;overflow:hidden">
+                  <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+                </div>
+                <div style="position:absolute;inset:0;overflow:hidden">
+                  <img alt="" style="position:absolute;height:182.95%;left:-178.12%;max-width:none;top:-1.48%;width:476.75%" src="assets/figma/433ca.png" />
+                </div>
+              </div>
+            </div>
+            <div style="position:absolute;height:181px;left:581px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-228px -20px;mask-size:702px 187px;top:555px;width:171px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2095" data-name="image 258">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+              </div>
+            </div>
+            <div style="position:absolute;height:174px;left:509px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-156px -23px;mask-size:702px 187px;top:558px;width:309px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2096" data-name="04-顺手牵羊 1">
+              <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/2f9bd.png" />
+            </div>
+            <div style="position:absolute;height:81px;left:580px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-227px -120px;mask-size:702px 187px;top:655px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939);mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2097"></div>
+            <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:669px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-287px -165px;mask-size:702px 187px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:700px;letter-spacing:1.2px;white-space:nowrap;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2098">
+              默认
+            </p>
+            <div style="position:absolute;border-width:4px;border-color:#795c2e;border-style:solid;height:183px;left:580px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-227px -18.411px;mask-size:702px 187px;border-radius:2px;top:553.41px;width:173px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2099"></div>
+          </div>
+        </div>
+        <div style="position:absolute;height:47px;left:555px;mask-mode:alpha;mask-composite:intersect;mask-clip:no-clip;mask-repeat:no-repeat;mask-position:-202px 4px;mask-size:702px 187px;top:531px;width:143px;mask-image:url('assets/figma/f0884.svg')" data-node-id="16:2100" data-name="image 265">
+          <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/65add.png" />
+        </div>
+      </div>
+      <div style="position:absolute;height:41px;left:370px;top:200px;width:256px;background-image:linear-gradient(to right,rgba(25,25,25,0.45),rgba(0,0,0,0))" data-node-id="16:2101"></div>
+      <div style="position:absolute;height:41px;left:370px;top:497px;width:256px;background-image:linear-gradient(to right,rgba(25,25,25,0.45),rgba(0,0,0,0))" data-node-id="16:2102"></div>
+      <p style="word-break:break-word;position:absolute;height:57px;line-height:81.688px;left:391px;font-style:normal;color:#f2e4c0;font-size:26px;top:180px;letter-spacing:1.3px;width:254px" data-node-id="16:2103">
+        开战 2/3
+      </p>
+      <p style="word-break:break-word;position:absolute;height:57px;line-height:81.688px;left:391px;font-style:normal;color:#f2e4c0;font-size:26px;top:477px;letter-spacing:1.3px;width:254px" data-node-id="16:2104">
+        选中手牌 2/3
+      </p>
+      <div style="position:absolute;display:contents;left:369px;top:255.41px" data-node-id="16:2105">
+        <div style="position:absolute;display:contents;left:369px;top:255.41px" data-node-id="16:2106">
+          <div style="position:absolute;height:181px;left:369px;top:257px;width:171px" data-node-id="16:2107" data-name="image 258">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+            </div>
+          </div>
+          <div style="position:absolute;left:377px;width:157px;height:157px;top:261px" data-node-id="16:2108" data-name="image 259">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/c9e56.png" />
+          </div>
+          <div style="position:absolute;height:74px;left:369px;top:364px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939)" data-node-id="16:2109"></div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:462px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:402.41px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2110">
+            十八周年
+          </p>
+          <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:369px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:2111"></div>
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:779px;top:255.41px" data-node-id="16:2112">
+        <div style="position:absolute;display:contents;left:779px;top:255.41px" data-node-id="16:2113">
+          <div style="position:absolute;height:181px;left:779px;top:257px;width:171px" data-node-id="16:2114" data-name="image 258">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+            </div>
+          </div>
+          <div style="position:absolute;height:129px;left:800px;top:273px;width:126px" data-node-id="16:2115">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/354a8.png" />
+          </div>
+          <div style="position:absolute;background-color:black;height:179px;left:782px;opacity:.45;top:257px;width:165px" data-node-id="16:2116"></div>
+          <div style="position:absolute;height:25px;left:911px;top:263px;width:37px" data-node-id="16:2117" data-name="形状 7 拷贝">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/ad0c0.png" />
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:868.5px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:405px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2118">
+            周年庆
+          </p>
+          <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:779px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:2119"></div>
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:580px;top:255px" data-node-id="16:2120">
+        <div style="position:absolute;display:contents;left:580px;top:255px" data-node-id="16:2121">
+          <div style="position:absolute;height:183px;left:581px;top:255px;width:172px" data-node-id="16:2122" data-name="组 5190 拷贝">
+            <div aria-hidden style="position:absolute;inset:0;pointer-events:none">
+              <div style="position:absolute;inset:0;overflow:hidden">
+                <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+              </div>
+              <div style="position:absolute;inset:0;overflow:hidden">
+                <img alt="" style="position:absolute;height:182.95%;left:-178.12%;max-width:none;top:-1.48%;width:476.75%" src="assets/figma/433ca.png" />
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;height:181px;left:581px;top:257px;width:171px" data-node-id="16:2123" data-name="image 258">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:193.99%;left:-64.26%;max-width:none;top:-56.28%;width:258.58%" src="assets/figma/74963.png" />
+            </div>
+          </div>
+          <div style="position:absolute;height:74px;left:580px;top:364px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939)" data-node-id="16:2124"></div>
+          <div style="position:absolute;height:126px;left:581px;top:272px;width:164px" data-node-id="16:2125" data-name="07-南蛮入侵 1">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:100%;left:-14.02%;max-width:none;top:0;width:136.59%" src="assets/figma/f0479.png" />
+            </div>
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:669px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:402px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:2126">
+            默认
+          </p>
+          <div style="position:absolute;border-width:4px;border-color:#795c2e;border-style:solid;height:183px;left:580px;border-radius:2px;top:255.41px;width:173px" data-node-id="16:2127"></div>
+        </div>
+      </div>
+      <div style="position:absolute;height:47px;left:341px;top:238px;width:143px" data-node-id="16:2128" data-name="image 264">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/65add.png" />
+      </div>
+      <div style="position:absolute;display:contents;left:385px;top:417px" data-node-id="16:2129">
+        <div style="position:absolute;height:32px;left:385px;opacity:.65;top:443px;width:149px" data-node-id="16:2130" data-name="时间底">
+          <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/2230d.png" />
+        </div>
+        <p style="word-break:break-word;position:absolute;line-height:81.688px;left:436px;font-style:normal;color:#f2e4c0;font-size:20px;top:417px;white-space:nowrap" data-node-id="16:2131">天 </p>
+        <p style="word-break:break-word;position:absolute;line-height:81.688px;left:468px;font-style:normal;color:#f2e4c0;font-size:20px;top:417px;white-space:nowrap" data-node-id="16:2132">
+          时
+        </p>
+        <p style="word-break:break-word;position:absolute;height:48px;line-height:81.688px;left:427px;font-style:normal;color:#f2e4c0;font-size:20px;top:419px;width:10px" data-node-id="16:2133">
+          1
+        </p>
+        <p style="word-break:break-word;position:absolute;height:48px;line-height:81.688px;left:446px;font-style:normal;color:#f2e4c0;font-size:20px;top:419px;width:20px" data-node-id="16:2134"> 6</p>
+      </div>
+      <div style="position:absolute;height:198px;left:385px;top:260px;width:202px" data-node-id="16:2135" data-name="image 266"></div>
+    </div>
+</template>
+<template id="frame-battle">
+<div style="position:relative;width:100%;height:100%" data-node-id="16:1907" data-name="4-1：牌局">
+      <div style="position:absolute;height:750px;left:0;top:0;width:1650px" data-node-id="16:1909" data-name="图层 544">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/5147c.png" />
+      </div>
+      <div style="translate:-50% 0;position:absolute;height:752px;left:calc(50% - 0.5px);top:0;width:1755px" data-node-id="16:1910" data-name="新">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/433ca.png" />
+      </div>
+      <div style="position:absolute;height:39px;left:28px;top:18px;width:65px" data-node-id="16:1911" data-name="返回  拷贝 5">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/3a18b.png" />
+      </div>
+      <div style="position:absolute;height:246px;left:706px;top:0;width:208px" data-node-id="16:1912" data-name="image 267">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/4e98b.png" />
+      </div>
+      <div style="position:absolute;height:262px;left:1415px;top:488px;width:203px" data-node-id="16:1913" data-name="image 268">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/0ceaa.png" />
+      </div>
+      <div style="position:absolute;height:169px;left:71px;top:564px;width:122px" data-node-id="16:1914" data-name="image 243">
+        <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+          <img alt="" style="position:absolute;height:171.34%;left:-21.31%;max-width:none;top:-29.75%;width:484.43%" src="assets/figma/88b43.png" />
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:513px;top:537px" data-node-id="16:1915">
+        <div style="position:absolute;display:contents;left:513px;top:537px" data-node-id="16:1916">
+          <div style="position:absolute;left:518px;width:183px;height:183px;top:544.41px" data-node-id="16:1917" data-name="组 5190 拷贝">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+            </div>
+          </div>
+          <div style="position:absolute;height:187px;left:524px;top:537px;width:168px" data-node-id="16:1918" data-name="UI">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+            </div>
+          </div>
+          <div style="position:absolute;background:#402f15;height:178px;left:527px;top:546px;width:165px" data-node-id="16:1919"></div>
+          <div style="position:absolute;height:139px;left:523px;top:588px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939)" data-node-id="16:1920"></div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:616px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:691.41px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1921">
+            十八周年
+          </p>
+          <div style="position:absolute;display:contents;left:513px;top:546.41px" data-node-id="16:1922">
+            <div style="position:absolute;display:flex;height:187.004px;align-items:center;justify-content:center;left:513px;top:546.41px;width:193.006px" data-node-id="16:1923">
+              <div style="scale:1 -1;flex:none;rotate:-41.94deg">
+                <div style="height:94.731px;position:relative;width:174.359px" data-name="image 254">
+                  <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                    <img alt="" style="position:absolute;height:1070.59%;left:-14.73%;max-width:none;top:-310.69%;width:96.94%" src="assets/figma/e25d3.png" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:523px;border-radius:2px;top:544.41px;width:173px" data-node-id="16:1924"></div>
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:711px;top:537px" data-node-id="16:1925">
+        <div style="position:absolute;display:contents;left:711px;top:537px" data-node-id="16:1926">
+          <div style="position:absolute;left:711px;width:183px;height:183px;top:544.41px" data-node-id="16:1927" data-name="组 5190 拷贝">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+            </div>
+          </div>
+          <div style="position:absolute;height:187px;left:717px;top:537px;width:168px" data-node-id="16:1928" data-name="UI">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+            </div>
+          </div>
+          <div style="position:absolute;background:#402f15;height:178px;left:720px;top:546px;width:165px" data-node-id="16:1929"></div>
+          <div style="position:absolute;height:139px;left:716px;top:588px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939)" data-node-id="16:1930"></div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:809.5px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:691.41px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1931">
+            默 认
+          </p>
+          <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:716px;border-radius:2px;top:544.41px;width:173px" data-node-id="16:1932"></div>
+        </div>
+        <div style="position:absolute;display:flex;height:157.843px;align-items:center;justify-content:center;left:718px;top:553px;width:158.849px" data-node-id="16:1933">
+          <div style="flex:none;rotate:45.53deg">
+            <div style="height:150.132px;position:relative;width:73.812px" data-name="image 256">
+              <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+                <img alt="" style="position:absolute;height:206.92%;left:-33.07%;max-width:none;top:-96.13%;width:841.73%" src="assets/figma/2edec.png" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="position:absolute;display:contents;left:904px;top:537px" data-node-id="16:1934">
+        <div style="position:absolute;display:contents;left:904px;top:537px" data-node-id="16:1935">
+          <div style="position:absolute;left:904px;width:183px;height:183px;top:544.41px" data-node-id="16:1936" data-name="组 5190 拷贝">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:130.6%;left:0;max-width:none;top:-2.83%;width:100%" src="assets/figma/1f29d.png" />
+            </div>
+          </div>
+          <div style="position:absolute;height:187px;left:910px;top:537px;width:168px" data-node-id="16:1937" data-name="UI">
+            <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+              <img alt="" style="position:absolute;height:425.68%;left:-192.47%;max-width:none;top:-2.83%;width:959.15%" src="assets/figma/cf510.png" />
+            </div>
+          </div>
+          <div style="position:absolute;background:#402f15;height:178px;left:913px;top:546px;width:165px" data-node-id="16:1938"></div>
+          <div style="position:absolute;height:139px;left:909px;top:588px;width:173px;background-image:linear-gradient(to bottom,rgba(18,18,18,0),#3f3939)" data-node-id="16:1939"></div>
+          <div style="position:absolute;left:918px;width:156px;height:156px;top:557.41px" data-node-id="16:1940" data-name="image 253">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/b580d.png" />
+          </div>
+          <div style="position:absolute;background-color:black;height:181px;left:913px;opacity:.45;top:546px;width:165px" data-node-id="16:1941"></div>
+          <div style="position:absolute;height:25px;left:1034px;top:557px;width:37px" data-node-id="16:1942" data-name="形状 7 拷贝">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/ad0c0.png" />
+          </div>
+          <p style="translate:-50% 0;word-break:break-word;position:absolute;line-height:24px;left:1002.5px;font-style:normal;color:#dfca96;font-size:28px;text-align:center;top:691.41px;letter-spacing:1.2px;white-space:nowrap" data-node-id="16:1943">
+            周年庆
+          </p>
+          <div style="position:absolute;border-width:4px;border-color:#a3361d;border-style:solid;height:183px;left:909px;border-radius:2px;top:544.41px;width:173px" data-node-id="16:1944"></div>
+        </div>
+      </div>
+      <div style="position:absolute;display:flex;height:49px;align-items:center;justify-content:center;left:447px;top:615px;width:43px" data-node-id="16:1945">
+        <div style="flex:none;rotate:90deg">
+          <div style="height:43px;position:relative;width:49px" data-name="下 拷贝 9">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/efc18.png" />
+          </div>
+        </div>
+      </div>
+      <div style="position:absolute;display:flex;height:49px;align-items:center;justify-content:center;left:1115px;top:615px;width:43px" data-node-id="16:1946">
+        <div style="rotate:-90deg;flex:none">
+          <div style="height:43px;position:relative;width:49px" data-name="下 拷贝 10">
+            <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/efc18.png" />
+          </div>
+        </div>
+      </div>
+      <div style="position:absolute;height:205px;left:702px;top:533px;width:208px" data-node-id="16:1947" data-name="选中">
+        <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+          <img alt="" style="position:absolute;height:100%;left:0;max-width:none;top:0;width:96.55%" src="assets/figma/cefdf.png" />
+        </div>
+      </div>
+      <div style="position:absolute;height:47px;left:499px;top:523px;width:143px" data-node-id="16:1948" data-name="image 265">
+        <img alt="" style="position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%" src="assets/figma/65add.png" />
+      </div>
+    </div>
+</template>
+</body>
+</html>
